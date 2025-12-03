@@ -18,7 +18,7 @@
     </properties>
 
     <dependencies>
-        <!-- Spring core + context -->
+
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-context</artifactId>
@@ -31,29 +31,26 @@
             <version>0.9.1</version>
         </dependency>
 
-        <!-- Spring AOP (suport @AspectJ) -->
+
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-aop</artifactId>
             <version>6.1.13</version>
         </dependency>
 
-        <!-- AspectJ weaver (obligatoriu la runtime pentru @Around/@AfterReturning etc.) -->
+
         <dependency>
             <groupId>org.aspectj</groupId>
             <artifactId>aspectjweaver</artifactId>
             <version>1.9.22.1</version>
         </dependency>
 
-        <!-- (OPȚIONAL) Spring Aspects: include aspecte predefinite Spring (tx, cache etc.)
-             Nu e necesar pentru aspectele tale custom, dar îl poți păstra aliniat. -->
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-aspects</artifactId>
             <version>6.1.13</version>
         </dependency>
 
-        <!-- Jakarta annotations (dacă mai folosești @PostConstruct etc.) -->
         <dependency>
             <groupId>jakarta.annotation</groupId>
             <artifactId>jakarta.annotation-api</artifactId>
