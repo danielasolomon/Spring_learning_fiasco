@@ -1,0 +1,11 @@
+### GET request to example server
+//POST http://localhost:8080/payment
+
+POST http://localhost:9090/payment
+Content-Type: application/json
+
+{
+  "amount": 1000
+}
+
+###

@@ -1,0 +1,19 @@
+### GET request to example server
+//GET http://localhost:8080/hello
+
+//GET http://localhost:8080/france
+
+//GET http://localhost:8080/all
+
+//POST http://localhost:8080/payment
+
+POST http://127.0.0.1:8080/payment
+Content-Type: application/json
+
+{
+  "amount": 1000
+}
+
+
+
+###
