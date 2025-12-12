@@ -1,0 +1,12 @@
+### GET request to example server
+POST http://localhost:8080/purchase
+Content-Type: application/json
+
+{
+  "product": "Spring Security in Action",
+  "price": 25.2
+}
+###
+
+
+GET http://localhost:8080/purchase
