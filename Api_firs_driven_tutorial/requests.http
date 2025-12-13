@@ -1,0 +1,15 @@
+### GET request to example server
+//GET http://localhost:8080/books
+
+//POST http://localhost:8080/books
+//Content-Type: application/json
+//Accept: application/json
+//
+//{
+//  "author": "mike",
+//  "name": "my book"
+//}
+
+GET http://localhost:8080/books/mybookID
+
+###
